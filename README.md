@@ -1,4 +1,20 @@
-## Hi there 👋
+# Hi, I'm Hung 👋
+
+## About Me
+- Aspiring Cybersecurity Professional
+- Learning Python
+- Interested in Information Security
+- IELTS Academic 7.5
+
+## Currently Learning
+- Python
+- Linux
+- Networking
+
+## Goals for 2026
+- Build a strong Python foundation
+- Learn Linux administration
+- Complete cybersecurity beginner labs
 
 <!--
 **hungletr2007/hungletr2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
